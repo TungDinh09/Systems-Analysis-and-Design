@@ -1,0 +1,20 @@
+{
+  "name": "sad-skills",
+  "interface": {
+    "displayName": "System Analysis & Design"
+  },
+  "plugins": [
+    {
+      "name": "system-analysis-design",
+      "source": {
+        "source": "local",
+        "path": "./plugins/system-analysis-design"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "system-analysis-design",
+  "version": "0.1.0",
+  "description": "Gather requirements, decompose systems, and draw consistently named system diagrams with shared systems-analysis rules.",
+  "author": {
+    "name": "TungDinh09",
+    "url": "https://github.com/TungDinh09"
+  },
+  "repository": "https://github.com/TungDinh09/Systems-Analysis-and-Design",
+  "keywords": [
+    "systems-analysis",
+    "requirements",
+    "decomposition",
+    "diagrams",
+    "mermaid"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "System Analysis & Design",
+        "shortDescription": "Requirements, decomposition and system diagrams",
+        "developerName": "TungDinh09",
+        "category": "Productivity",
+        "capabilities": [
+          "Read",
+          "Write"
+        ]
+      }
+    }
+  }
+}

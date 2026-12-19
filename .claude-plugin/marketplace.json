@@ -1,0 +1,14 @@
+{
+  "name": "sad-skills",
+  "description": "Systems analysis and design skills",
+  "owner": {
+    "name": "TungDinh09"
+  },
+  "plugins": [
+    {
+      "name": "system-analysis-design",
+      "source": "./plugins/system-analysis-design",
+      "description": "Gather requirements, decompose systems, and draw consistently named system diagrams with shared systems-analysis rules."
+    }
+  ]
+}
