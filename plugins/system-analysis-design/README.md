@@ -1,6 +1,6 @@
 # System Analysis & Design skills
 
-Agent skills and slash commands for Claude Code, Codex, Gemini CLI and Cursor. Status: only Claude Code is load-tested; the Codex, Gemini CLI and Cursor manifests and commands follow their documentation and are untested.
+Agent skills and slash commands for Claude Code, Codex, Gemini CLI, Cursor and Antigravity. Status: only Claude Code is load-tested; support for Codex, Gemini CLI, Cursor and Antigravity follows their documentation and is untested.
 
 | Skill | Use it to |
 |---|---|
@@ -21,6 +21,7 @@ Agent skills and slash commands for Claude Code, Codex, Gemini CLI and Cursor. S
 | Gemini CLI | `/dfd docs/requirements.md` |
 | Codex | `$draw-system-diagram dfd docs/requirements.md` |
 | Cursor | `/draw-system-diagram dfd docs/requirements.md` |
+| Antigravity | `/draw-system-diagram dfd docs/requirements.md` (the plugin documentation lists no `commands/` component, so do not expect `/dfd`) |
 
 - A type command draws one chart. A group command only writes a plan; drawing starts after you confirm the numbers.
 - Charts go to `docs/analysis/diagrams/`, tracked in `docs/analysis/index.md` (Title, Type, File, Parent, Status, Sources).
@@ -51,13 +52,46 @@ codex plugin marketplace add ./
 
 Then install the plugin from that marketplace in the app.
 
+**Antigravity**
+
+With the Antigravity CLI:
+
+```
+agy plugin validate ./plugins/system-analysis-design
+agy plugin install ./plugins/system-analysis-design
+```
+
+With the app only, copy the plugin folder (PowerShell):
+
+```
+New-Item -ItemType Directory -Force "$HOME\.gemini\config\plugins"
+Copy-Item -Recurse -Force .\plugins\system-analysis-design "$HOME\.gemini\config\plugins\"
+```
+
+On macOS or Linux:
+
+```
+mkdir -p ~/.gemini/config/plugins
+cp -R ./plugins/system-analysis-design ~/.gemini/config/plugins/
+```
+
+To install the skills without the plugin, copy the folders inside `skills/` into one of these:
+
+| Folder | Scope |
+|---|---|
+| `<project>/.agents/skills/` | One project |
+| `~/.gemini/config/skills/` | All projects, Antigravity only |
+| `~/.agents/skills/` | All projects, shared with other tools that read this folder |
+
+Use either the plugin or the copied skills, not both. A copy does not update itself: copy or install again after the skills change. See the Antigravity documentation for [skills](https://antigravity.google/docs/skills/) and [plugins](https://antigravity.google/docs/plugins).
+
 **Cursor**, or any tool without its plugin system: copy the folders inside `skills/` into `~/.agents/skills/`. Codex, Gemini CLI and Cursor all read that folder. For one tool, use either this or its plugin, not both, or the skills may be listed twice.
 
 ## Manifests
 
 | File | Read by |
 |---|---|
-| `plugin.json` | Codex, Cursor (Agent Plugins standard) |
+| `plugin.json` | Codex, Cursor, Antigravity (Agent Plugins standard) |
 | `.claude-plugin/plugin.json` | Claude Code |
 | `gemini-extension.json` | Gemini CLI |
 
