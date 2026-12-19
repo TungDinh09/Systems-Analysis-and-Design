@@ -1,42 +1,52 @@
 ---
 name: draw-system-diagram
-description: Required rules for naming, notation, levels and splitting of system diagrams in Mermaid. Covers context, function decomposition (FDD), data flow (DFD), BPMN or swimlane, ERD, use case, sequence and state machine. Load it before drawing, naming, choosing, reviewing or splitting any of these diagrams, even when the request looks simple, names the type, or wants the answer only in chat. Also for Vietnamese requests such as "vẽ sơ đồ", "đặt tên sơ đồ", "tách sơ đồ".
+description: Draw, name, plan, split or review system diagrams in Mermaid by shared rules. Load before any context, FDD, WBS, DFD, BPMN, swimlane, flowchart, decision table, ERD, data dictionary, CRUD, UML, C4, ADR or RTM work, even a quick one in chat ("vẽ sơ đồ", "tách sơ đồ").
 ---
 
 # Draw a system diagram
 
-Produce the smallest chart that answers one question for one reader.
+Produce the smallest chart that answers one question for one reader, and keep the analysis index current.
 
-Read [core rules](references/core-rules.md) first, unless they are already in context from another skill in this package.
+Read only what the task needs, and skip what is already in context:
 
-## Choose the type
+- Always: [core rules](references/core-rules.md), [chart rules](references/chart-rules.md), [naming rules](references/naming-rules.md).
+- When writing files: [index rules](references/index-rules.md). For a quick chart in chat, answer in chat and create no files unless asked.
+- The reference of the chosen type. If the command does not name it, look it up in the [catalog](references/catalog.md).
 
-If the user named a type, use it, unless it cannot answer their question; then say so and suggest one that can.
+## Pick the mode
 
-| Question | Diagram | Reference |
+| Mode | When | What happens |
 |---|---|---|
-| Who and what does the system exchange data with? | Context | [context.md](references/context.md) |
-| What functions does it consist of? | FDD | [fdd.md](references/fdd.md) |
-| How does data move, and where is it stored? | DFD | [dfd.md](references/dfd.md) |
-| Who does which step, in what order? | BPMN or swimlane | [bpmn-swimlane.md](references/bpmn-swimlane.md) |
-| What information is kept, and how is it related? | ERD | [erd.md](references/erd.md) |
-| What goals can each user achieve? | Use case | [use-case.md](references/use-case.md) |
-| Which parts call each other in one scenario? | Sequence | [sequence.md](references/sequence.md) |
-| What conditions does one object pass through? | State machine | [state-machine.md](references/state-machine.md) |
+| **Single** | A type is named, by the user or by a command | Draw that one type |
+| **Group** | A group is named (`uml`, `c4`, `process-models`, `data-models`, `decomposition-charts`) | If the user also names a type in the group, use single mode. Otherwise plan the group, confirm, draw |
+| **Plan** | The user asks what to draw, wants "everything needed", or gives a folder or document with no type | Plan, confirm, draw in order |
 
-Read **only** the reference for the chosen type. If several types are needed, propose the list and draw them one at a time, from the broadest zoom down.
+If the user names a type that has no reference here (for example a Gantt chart), apply the core and chart rules and say that this package has no specific rules for it.
 
-For a type not listed, such as class, C4 or deployment, apply the core rules and say that this package has no specific rules for it.
+## Gather the input
 
-## Steps
+Use, in this order: what the user passed, `docs/analysis/index.md` and the files it lists, then the document or folder the user named. When reading a folder, list its tree first, then read only the files that name actors, functions, flows, entities, rules or requirements. Do not read a whole repository. If the sources do not contain what the type needs, ask or list the gaps. Never invent them.
+
+## Single mode
 
 1. State the question, the reader, the scope and the zoom level.
-2. List the elements and connections from the available facts. Ask about gaps that would change the structure; record the rest as assumptions.
-3. Count the main elements against the type's limit. If it is exceeded, plan the parent and child charts **before** drawing.
-4. Name everything by the core naming rules, and give the chart its title and file name.
-5. Draw it in Mermaid.
-6. Run the checklist in the type's reference, then check that names and IDs match the related charts.
-7. If a Mermaid renderer is available, render the chart and fix any errors. If not, say that it was not rendered.
+2. Read the reference for the type. Read only that one.
+3. List the elements and connections from the facts. Ask about gaps that would change the structure; record the rest as assumptions.
+4. Count the main elements against the type's limit. If it is exceeded, plan parent and child charts by the chart rules **before** drawing.
+5. Name everything by the naming rules. Title: `<Chart type> – <ID and name of scope>`.
+6. Draw it.
+7. Run the type's checklist, then check that names and IDs match the related charts in the index.
+8. Write the file and update `index.md`: add or update the chart's row as `drawn`, add new IDs to the ID map, and mark charts whose sources changed as `needs-update`.
+9. If a Mermaid renderer is available, render and fix errors. If not, say it was not rendered.
+
+## Group mode and plan mode
+
+1. Gather the input. In group mode, consider only the types of that group.
+2. Follow [diagram plan](references/diagram-plan.md). Present the plan table and stop.
+3. After the user confirms by number, draw the confirmed charts in dependency order, one file each, using single mode. Update the index after each one.
+4. Finish with the list of what was drawn, what was deferred, and a suggestion to run the `analysis-status` command.
+
+Never draw every type of a group because it exists.
 
 ## Deliver each chart as
 
@@ -55,7 +65,9 @@ For a type not listed, such as class, C4 or deployment, apply the core rules and
 **Assumptions and open questions:** …
 ````
 
-Translate the headings into the user's language.
+Tables, matrices and documents (`decision-table`, `data-dictionary`, `crud-matrix`, `timing-diagram`, `adr`, `rtm`) replace the Mermaid block with the table or document.
+
+Write every heading and label of the wrapper in the user's language, including "How to read it", "Child charts" and "Assumptions and open questions". Do not leave any of them in English.
 
 ## Mermaid safety
 
@@ -63,4 +75,4 @@ Translate the headings into the user's language.
 - Never use `end` in lowercase as a node ID.
 - Draw two one-way arrows instead of a two-headed arrow when the contents differ.
 - Do not rely on colour alone to carry meaning.
-- DFD, BPMN and use case diagrams are drawn here as approximations with `flowchart`. Say so when the user needs the formal notation.
+- Chart types without native Mermaid notation are approximations. Say so when the user needs the formal notation.

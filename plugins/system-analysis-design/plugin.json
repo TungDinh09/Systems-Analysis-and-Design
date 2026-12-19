@@ -1,8 +1,8 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "system-analysis-design",
-  "version": "0.1.0",
-  "description": "Gather requirements, decompose systems, and draw consistently named system diagrams with shared systems-analysis rules.",
+  "version": "0.2.0",
+  "description": "Gather requirements, decompose systems, and draw 33 kinds of consistently named system diagrams, each with its own command, using shared systems-analysis rules.",
   "author": {
     "name": "TungDinh09",
     "url": "https://github.com/TungDinh09"

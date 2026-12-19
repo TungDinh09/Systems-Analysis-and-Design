@@ -1,0 +1,6 @@
+description = "Report and verify the analysis set, showing planned, drawn and stale charts and any inconsistency"
+prompt = """
+Activate the `track-system-analysis` skill and follow it.
+
+User input: {{args}}
+"""

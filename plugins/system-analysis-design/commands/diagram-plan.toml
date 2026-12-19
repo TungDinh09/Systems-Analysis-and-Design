@@ -1,0 +1,8 @@
+description = "Propose the minimum set of diagrams the sources justify, without drawing them"
+prompt = """
+Activate the `draw-system-diagram` skill and follow it in plan mode.
+
+User input: {{args}}
+
+Propose the plan and wait for confirmation. Do not draw anything yet.
+"""
