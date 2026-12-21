@@ -49,7 +49,7 @@ Môi trường
 Ngoài ra có thể phân loại môi trường theo phạm vi: **môi trường tổ chức** (các phòng ban, hệ thống khác trong ngân hàng) và **môi trường bên ngoài tổ chức** (khách hàng, đối tác, cơ quan quản lý, thị trường).
 
 ## 6. Minh họa: môi trường của BankAssist
-Mã EX-xx và SH-xx theo [case study](../../../case-study/bankassist.md).
+Mã EX-xx và SH-xx theo [case study](../../case-study/bankassist.md).
 
 | Thành phần môi trường | Loại | Tác động qua lại |
 |---|---|---|

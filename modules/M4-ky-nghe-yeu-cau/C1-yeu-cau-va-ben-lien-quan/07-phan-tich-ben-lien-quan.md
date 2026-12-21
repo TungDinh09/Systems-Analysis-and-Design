@@ -46,7 +46,7 @@ quadrantChart
     "SH-02 Nhân viên CSKH": [0.8, 0.15]
     "SH-10 Đội nội dung": [0.55, 0.2]
 ```
-**Cách đọc:** trục ngang là mức quan tâm, trục dọc là quyền lực. Góc phải trên (**quản lý chặt chẽ**): tham gia sâu, ra quyết định. Góc trái trên (**giữ hài lòng**): quyền lực cao nhưng ít quan tâm thường ngày – báo cáo định kỳ, xin ý kiến ở điểm then chốt. Góc phải dưới (**thông tin đầy đủ**): quan tâm cao nhưng ít quyền – mời tham gia thu thập yêu cầu, kiểm thử. Góc trái dưới (**theo dõi**). Vị trí các điểm dựa trên cột Quyền lực/Quan tâm của [sổ đăng ký](../../../case-study/bankassist.md); "Trung bình" được đặt quanh giữa trục.
+**Cách đọc:** trục ngang là mức quan tâm, trục dọc là quyền lực. Góc phải trên (**quản lý chặt chẽ**): tham gia sâu, ra quyết định. Góc trái trên (**giữ hài lòng**): quyền lực cao nhưng ít quan tâm thường ngày – báo cáo định kỳ, xin ý kiến ở điểm then chốt. Góc phải dưới (**thông tin đầy đủ**): quan tâm cao nhưng ít quyền – mời tham gia thu thập yêu cầu, kiểm thử. Góc trái dưới (**theo dõi**). Vị trí các điểm dựa trên cột Quyền lực/Quan tâm của [sổ đăng ký](../../case-study/bankassist.md); "Trung bình" được đặt quanh giữa trục.
 
 ## 5. Phân loại
 | Cách phân loại | Nhóm |

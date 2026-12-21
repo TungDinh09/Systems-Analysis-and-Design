@@ -77,7 +77,7 @@ flowchart LR
     LLM -->|"Kết quả ngôn ngữ"| S
     S -->|"Yêu cầu chuyển giao kèm tóm tắt"| CC
 ```
-**Cách đọc:** khối tròn số 0 là toàn bộ BankAssist; tám khối chữ nhật là tác nhân ngoài EX-01, EX-03…EX-09 trong [case study](../../../case-study/bankassist.md). Nhân viên CSKH (EX-02) không xuất hiện vì họ tương tác **qua** nền tảng tổng đài, không trực tiếp với BankAssist. Mỗi mũi tên là luồng dữ liệu có tên danh từ. Không có kho dữ liệu nào được vẽ.
+**Cách đọc:** khối tròn số 0 là toàn bộ BankAssist; tám khối chữ nhật là tác nhân ngoài EX-01, EX-03…EX-09 trong [case study](../../case-study/bankassist.md). Nhân viên CSKH (EX-02) không xuất hiện vì họ tương tác **qua** nền tảng tổng đài, không trực tiếp với BankAssist. Mỗi mũi tên là luồng dữ liệu có tên danh từ. Không có kho dữ liệu nào được vẽ.
 
 **Kiểm tra quy tắc:** một process ✓; không kho dữ liệu ✓; luồng là danh từ ✓; không có luồng tác nhân – tác nhân ✓ (luồng Nền tảng tổng đài – Nhân viên nằm ngoài hệ thống nên không vẽ); mỗi tác nhân có ít nhất một luồng ✓.
 

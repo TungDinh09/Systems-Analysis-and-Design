@@ -295,4 +295,4 @@ PK = khóa chính (primary key), FK = khóa ngoại (foreign key).
 | 5 Chuyển giao | P6 | UC-07 | CT-02 | `HandoffRequest` |
 | 6 Giám sát | P7 | UC-08 | CT-07, CT-08, CT-09 | `AuditLog`, `Feedback` |
 
-Bảng này là "xương sống" để kiểm tra tính nhất quán giữa các mô hình, xem [M9 – Kiểm tra nhất quán](../modules/M9-tich-hop/C1-quy-trinh-phan-tich-dau-cuoi/03-kiem-tra-nhat-quan.md).
+Bảng này là "xương sống" để kiểm tra tính nhất quán giữa các mô hình, xem [M9 – Kiểm tra nhất quán](../M9-tich-hop/C1-quy-trinh-phan-tich-dau-cuoi/03-kiem-tra-nhat-quan.md).

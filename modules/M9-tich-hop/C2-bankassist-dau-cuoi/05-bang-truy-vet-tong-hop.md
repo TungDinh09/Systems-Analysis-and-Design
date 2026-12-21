@@ -1,7 +1,7 @@
 # BankAssist (5): bảng truy vết tổng hợp (Consolidated Traceability Matrix)
 
 > **M9 · Chương 2 · Khái niệm 5/5** · Nhãn: **[Cốt lõi]** · Cần đọc trước: [RTM](../../M4-ky-nghe-yeu-cau/C3-dac-ta-yeu-cau/04-rtm.md), [Truy vết xuyên mô hình](../C1-quy-trinh-phan-tich-dau-cuoi/02-truy-vet-xuyen-mo-hinh.md)
-> [⬅️ Kiến trúc và triển khai](04-kien-truc-trien-khai.md) · [➡️ Về README giáo trình](../../../README.md)
+> [⬅️ Kiến trúc và triển khai](04-kien-truc-trien-khai.md) · [➡️ Về README giáo trình](../../README.md)
 
 ## 1. Mục tiêu học tập
 - Đọc bảng truy vết đầy đủ của BankAssist: 16 FR qua mọi mô hình.
@@ -91,8 +91,8 @@ flowchart LR
 **Kỹ năng thực hành cần đạt:** lập bảng truy vết tổng hợp cho một hệ thống, phân biệt ô "không áp dụng" với lỗ hổng, và rút ra ít nhất ba phát hiện về độ phủ, phụ thuộc và rủi ro.
 
 ## 11. Kiến thức liên quan
-- Quay về: [README giáo trình](../../../README.md), [Lộ trình](../../../roadmap.md), [Sổ đăng ký case study](../../../case-study/bankassist.md).
+- Quay về: [README giáo trình](../../README.md), [Lộ trình](../../roadmap.md), [Sổ đăng ký case study](../../case-study/bankassist.md).
 - Nguồn: Gotel & Finkelstein (1994); ISO/IEC/IEEE 29148:2018; IIBA (2015). *BABOK v3* §5.1.
 
 ---
-[⬅️ Kiến trúc và triển khai](04-kien-truc-trien-khai.md) · [➡️ Về README giáo trình](../../../README.md)
+[⬅️ Kiến trúc và triển khai](04-kien-truc-trien-khai.md) · [➡️ Về README giáo trình](../../README.md)

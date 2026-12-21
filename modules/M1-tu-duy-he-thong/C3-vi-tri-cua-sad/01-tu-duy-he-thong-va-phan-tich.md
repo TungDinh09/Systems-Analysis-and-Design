@@ -94,7 +94,7 @@ Ba cách tư duy **bổ sung**, không thay thế nhau.
 ## 11. Kiến thức liên quan
 - Tiếp theo: [Phân tích và thiết kế](02-phan-tich-va-thiet-ke.md).
 - [Top-down và bottom-up](../../M2-phan-ra-he-thong/C1-tu-duy-phan-ra/02-top-down-bottom-up.md) – áp dụng tư duy phân tích có phương pháp.
-- Nguồn: Meadows (2008); Ackoff (1999); Senge (2006). Xem [references.md](../../../references.md).
+- Nguồn: Meadows (2008); Ackoff (1999); Senge (2006). Xem [references.md](../../references.md).
 
 ---
 [⬅️ Tổng quan chương](00-tong-quan.md) · [➡️ Phân tích và thiết kế](02-phan-tich-va-thiet-ke.md)

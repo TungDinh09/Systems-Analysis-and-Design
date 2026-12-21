@@ -34,7 +34,7 @@ flowchart LR
 - Bảng truy vết tổng hợp là sản phẩm cuối, cho thấy độ phủ, phụ thuộc và nơi tập trung rủi ro.
 
 ## Kiến thức liên quan
-- [README giáo trình](../../../README.md) · [Lộ trình](../../../roadmap.md) · [Thuật ngữ](../../../glossary.md).
+- [README giáo trình](../../README.md) · [Lộ trình](../../roadmap.md) · [Thuật ngữ](../../glossary.md).
 
 ## Tài liệu tham khảo chính
 - Dennis, A., Wixom, B. H., & Roth, R. M. (2018). *Systems Analysis and Design* (7th ed.).

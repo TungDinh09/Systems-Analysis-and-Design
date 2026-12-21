@@ -1,7 +1,7 @@
 # Module 1 – Tư duy hệ thống và khái niệm nền tảng
 
 > **Cấp độ:** 1 – Nền tảng · **Thời gian đọc:** khoảng 2,5 giờ · **Cần đọc trước:** không
-> [⬆️ Giáo trình](../../README.md) · [🗺️ Bản đồ kiến thức](../../roadmap.md) · [➡️ Module 2](../M2-phan-ra-he-thong/README.md)
+> [⬆️ Giáo trình](../README.md) · [🗺️ Bản đồ kiến thức](../roadmap.md) · [➡️ Module 2](../M2-phan-ra-he-thong/README.md)
 
 Module này xây bộ khung tư duy để nhìn bất kỳ thứ gì như một hệ thống: gồm những gì, ranh giới ở đâu, trao đổi gì với bên ngoài, vận hành theo thời gian ra sao, và SA&D nằm ở đâu trong quá trình làm phần mềm. Mọi module sau đều dùng các khái niệm ở đây.
 

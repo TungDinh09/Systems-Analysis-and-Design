@@ -70,7 +70,7 @@ flowchart TB
     F6 --> F62["6.2 Thu thập đánh giá"]
     F6 --> F63["6.3 Báo cáo chỉ số"]
 ```
-**Cách đọc:** đường nối từ cha xuống con nghĩa là "gồm có". Mã số trùng khớp với mục 6 của [case study](../../../case-study/bankassist.md). Sơ đồ không cho biết chức năng nào chạy trước.
+**Cách đọc:** đường nối từ cha xuống con nghĩa là "gồm có". Mã số trùng khớp với mục 6 của [case study](../../case-study/bankassist.md). Sơ đồ không cho biết chức năng nào chạy trước.
 
 **Truy vết sang mô hình khác:**
 | Nút FDD | Yêu cầu | Process DFD | Use case |

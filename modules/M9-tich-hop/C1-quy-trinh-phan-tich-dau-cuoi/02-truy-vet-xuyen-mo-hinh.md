@@ -28,7 +28,7 @@ RTM ở M4 nối **yêu cầu** với sản phẩm. Nhưng các mô hình cũng 
 | Use case | Ca kiểm thử | Mã `TC-UCxx-nn` |
 
 ## 4. Nguyên lý hoạt động
-- **Một nguồn sự thật cho mã định danh:** [sổ đăng ký case study](../../../case-study/bankassist.md) đóng vai trò này; mọi mô hình dùng đúng mã ở đó.
+- **Một nguồn sự thật cho mã định danh:** [sổ đăng ký case study](../../case-study/bankassist.md) đóng vai trò này; mọi mô hình dùng đúng mã ở đó.
 - **Truy vết hai chiều:** xuôi (yêu cầu → hiện thực: đã làm đủ chưa?) và ngược (hiện thực → yêu cầu: có gì thừa, có gì không lý do?).
 - **Phân tích tác động:** từ phần tử thay đổi, đi theo mọi khóa nối để liệt kê phần tử bị ảnh hưởng.
 

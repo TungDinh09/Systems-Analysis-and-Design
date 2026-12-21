@@ -64,7 +64,7 @@ flowchart LR
 **Cách đọc:** mỗi hộp «component» là một thành phần; nhãn "requires ◐ X" trên mũi tên nghĩa là thành phần ở gốc **yêu cầu** giao diện X mà thành phần ở đích **cung cấp** – trong UML chuẩn đây là ký hiệu ổ cắm (◐) lắp vào quả bóng (○). Mũi tên nét đứt là phụ thuộc **gián tiếp qua sự kiện** (Message Broker, ADR-02). Mermaid không có ký hiệu ball-and-socket nên dùng nhãn thay thế.
 
 **Đối chiếu với các mô hình khác:**
-- Các thành phần tương ứng chức năng FDD 1, 2, 3, 5 (trong CT-02), 4 (CT-03), 6 (CT-08) – xem [bảng ánh xạ](../../../case-study/bankassist.md) mục 11.
+- Các thành phần tương ứng chức năng FDD 1, 2, 3, 5 (trong CT-02), 4 (CT-03), 6 (CT-08) – xem [bảng ánh xạ](../../case-study/bankassist.md) mục 11.
 - **Chỉ Language Understanding** gọi LLM Provider → khớp DFD (mọi lời gọi LLM qua P2) và ADR-04.
 - Knowledge cần LanguageAPI để sinh câu trả lời – phụ thuộc này cũng xuất hiện trong DFD (P3 ↔ P2).
 

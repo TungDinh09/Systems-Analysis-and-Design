@@ -92,7 +92,7 @@ Danh sách thẻ = { mã tham chiếu thẻ + 4 số cuối + trạng thái th�
 
 ## 11. Kiến thức liên quan
 - Tiếp theo: [Ma trận CRUD](02-crud-matrix.md).
-- [Phân mức và cân bằng DFD](../../M5-mo-hinh-quy-trinh/C1-flowchart-va-dfd/04-phan-muc-va-can-bang-dfd.md), [Glossary của giáo trình](../../../glossary.md).
+- [Phân mức và cân bằng DFD](../../M5-mo-hinh-quy-trinh/C1-flowchart-va-dfd/04-phan-muc-va-can-bang-dfd.md), [Glossary của giáo trình](../../glossary.md).
 - Nguồn: DeMarco (1978) ch. 13–14; Kendall & Kendall (2019) ch. 8; DAMA International (2017). *DAMA-DMBOK* (2nd ed.).
 
 ---

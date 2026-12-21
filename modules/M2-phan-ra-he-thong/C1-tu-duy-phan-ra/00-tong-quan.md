@@ -55,4 +55,4 @@ flowchart TB
 
 ## Tài liệu tham khảo chính
 - Parnas (1972); Yourdon & Constantine (1979); Dijkstra (1974); DeMarco (1978).
-- Đầy đủ: [references.md](../../../references.md).
+- Đầy đủ: [references.md](../../references.md).

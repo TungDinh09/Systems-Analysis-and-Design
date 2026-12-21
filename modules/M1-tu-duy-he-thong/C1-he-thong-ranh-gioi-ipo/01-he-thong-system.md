@@ -64,7 +64,7 @@ Có nhiều cách phân loại hệ thống. Các cách dưới đây hay gặp 
 **Hệ thống thông tin (Information System)** – đối tượng chính của SA&D – là hệ thống xã hội – kỹ thuật gồm năm loại phần tử: **con người, quy trình, dữ liệu, phần mềm, phần cứng**, phối hợp để thu thập, xử lý, lưu trữ và cung cấp thông tin.
 
 ## 6. Minh họa: BankAssist
-Xem toàn bộ case study tại [case-study/bankassist.md](../../../case-study/bankassist.md).
+Xem toàn bộ case study tại [case-study/bankassist.md](../../case-study/bankassist.md).
 
 | Yếu tố | Trong BankAssist |
 |---|---|
@@ -122,7 +122,7 @@ Câu này sẽ là tiêu chí để quyết định mọi thứ sau đó: yêu c
 - Tiếp theo: [Hệ thống con](02-he-thong-con-subsystem.md) – chia hệ thống thành các phần.
 - [Tư duy hệ thống và tư duy phân tích](../C3-vi-tri-cua-sad/01-tu-duy-he-thong-va-phan-tich.md) – quay lại tính trồi ở mức sâu hơn.
 - [Yêu cầu nghiệp vụ](../../M4-ky-nghe-yeu-cau/C1-yeu-cau-va-ben-lien-quan/02-yeu-cau-nghiep-vu.md) – mục đích đo được trở thành yêu cầu nghiệp vụ BR-01.
-- Nguồn: Meadows (2008), ch. 1; Kendall & Kendall (2019), ch. 2. Xem [references.md](../../../references.md).
+- Nguồn: Meadows (2008), ch. 1; Kendall & Kendall (2019), ch. 2. Xem [references.md](../../references.md).
 
 ---
 [⬅️ Tổng quan chương](00-tong-quan.md) · [➡️ Hệ thống con](02-he-thong-con-subsystem.md)

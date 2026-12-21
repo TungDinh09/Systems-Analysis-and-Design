@@ -53,7 +53,7 @@ flowchart LR
 ## 7. Ứng dụng
 - **Thiết kế bảo mật:** phần càng mở càng cần kiểm tra đầu vào kỹ. Với trợ lý AI, đầu vào tự do mở ra rủi ro **chèn lệnh (prompt injection)** – khách cố tình viết câu khiến mô hình làm sai. Đây là lý do giao dịch không được thực hiện trực tiếp từ đầu ra của LLM mà phải qua Transaction Service với quy tắc cứng.
 - **Kế hoạch bảo trì:** hệ thống mở cần quy trình cập nhật thường xuyên để chống entropy.
-- **Quyết định kiến trúc:** cô lập phần cần ổn định (giao dịch, kiểm toán) khỏi phần hay thay đổi (hội thoại, AI) – xem [ADR-01](../../../case-study/bankassist.md).
+- **Quyết định kiến trúc:** cô lập phần cần ổn định (giao dịch, kiểm toán) khỏi phần hay thay đổi (hội thoại, AI) – xem [ADR-01](../../case-study/bankassist.md).
 
 ## 8. So sánh
 | | Hệ thống mở | Hệ thống (tương đối) đóng |

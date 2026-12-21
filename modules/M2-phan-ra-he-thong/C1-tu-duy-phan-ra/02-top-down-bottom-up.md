@@ -43,7 +43,7 @@ Trong thập niên 1970, **lập trình có cấu trúc** của Niklaus Wirth ("
 | Kỹ thuật đi kèm | Phân rã chức năng, FDD | Affinity diagram, phân tích tài liệu | Cả hai |
 
 ## 6. Minh họa: phân rã BankAssist bằng hai hướng
-**Top-down:** từ mục đích "giải quyết yêu cầu lặp lại" → 6 hệ thống con (xem [case study](../../../case-study/bankassist.md) mục 6) → các chức năng con.
+**Top-down:** từ mục đích "giải quyết yêu cầu lặp lại" → 6 hệ thống con (xem [case study](../../case-study/bankassist.md) mục 6) → các chức năng con.
 
 **Bottom-up:** nhà phân tích lấy mẫu 500 cuộc gọi tổng đài, ghi lại nội dung:
 | Câu khách nói | Nhóm |

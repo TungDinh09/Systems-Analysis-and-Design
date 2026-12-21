@@ -101,7 +101,7 @@ Kiểm soát giao dịch chuyển tiền kết hợp cả ba loại: **phòng ng
 - Tiếp theo: [Hệ thống mở và đóng](03-he-thong-mo-dong-open-closed.md).
 - [Yêu cầu phi chức năng](../../M4-ky-nghe-yeu-cau/C1-yeu-cau-va-ben-lien-quan/05-yeu-cau-phi-chuc-nang.md).
 - [Bảng quyết định](../../M5-mo-hinh-quy-trinh/C3-logic-quyet-dinh/02-decision-table.md) – quy tắc của bộ so sánh.
-- Nguồn: Kendall & Kendall (2019) ch. 2; Wiener (1948). Xem [references.md](../../../references.md).
+- Nguồn: Kendall & Kendall (2019) ch. 2; Wiener (1948). Xem [references.md](../../references.md).
 
 ---
 [⬅️ Vòng phản hồi](01-vong-phan-hoi-feedback-loop.md) · [➡️ Hệ thống mở và đóng](03-he-thong-mo-dong-open-closed.md)

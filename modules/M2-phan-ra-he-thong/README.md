@@ -1,7 +1,7 @@
 # Module 2 – Giải quyết vấn đề và phân rã hệ thống
 
 > **Cấp độ:** 1 – Nền tảng · **Thời gian đọc:** khoảng 2,5 giờ · **Cần đọc trước:** [Module 1](../M1-tu-duy-he-thong/README.md)
-> [⬆️ Giáo trình](../../README.md) · [🗺️ Bản đồ kiến thức](../../roadmap.md) · [⬅️ Module 1](../M1-tu-duy-he-thong/README.md) · [➡️ Module 3](../M3-sdlc/README.md)
+> [⬆️ Giáo trình](../README.md) · [🗺️ Bản đồ kiến thức](../roadmap.md) · [⬅️ Module 1](../M1-tu-duy-he-thong/README.md) · [➡️ Module 3](../M3-sdlc/README.md)
 
 Module này trả lời: làm sao chia một hệ thống phức tạp thành các phần dễ hiểu, biết cách chia nào tốt, và vẽ kết quả thành sơ đồ. Đây là nền cho mọi mô hình ở các module sau, và cho kiến trúc ở M8.
 

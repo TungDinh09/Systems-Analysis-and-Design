@@ -29,63 +29,7 @@ Agent skills and slash commands for Claude Code, Codex, Gemini CLI, Cursor and A
 
 ## Install
 
-Run these from the repository root.
-
-**Claude Code**
-
-```
-claude plugin marketplace add ./
-claude plugin install system-analysis-design@sad-skills
-```
-
-**Gemini CLI**
-
-```
-gemini extensions install ./plugins/system-analysis-design
-```
-
-**Codex**
-
-```
-codex plugin marketplace add ./
-```
-
-Then install the plugin from that marketplace in the app.
-
-**Antigravity**
-
-With the Antigravity CLI:
-
-```
-agy plugin validate ./plugins/system-analysis-design
-agy plugin install ./plugins/system-analysis-design
-```
-
-With the app only, copy the plugin folder (PowerShell):
-
-```
-New-Item -ItemType Directory -Force "$HOME\.gemini\config\plugins"
-Copy-Item -Recurse -Force .\plugins\system-analysis-design "$HOME\.gemini\config\plugins\"
-```
-
-On macOS or Linux:
-
-```
-mkdir -p ~/.gemini/config/plugins
-cp -R ./plugins/system-analysis-design ~/.gemini/config/plugins/
-```
-
-To install the skills without the plugin, copy the folders inside `skills/` into one of these:
-
-| Folder | Scope |
-|---|---|
-| `<project>/.agents/skills/` | One project |
-| `~/.gemini/config/skills/` | All projects, Antigravity only |
-| `~/.agents/skills/` | All projects, shared with other tools that read this folder |
-
-Use either the plugin or the copied skills, not both. A copy does not update itself: copy or install again after the skills change. See the Antigravity documentation for [skills](https://antigravity.google/docs/skills/) and [plugins](https://antigravity.google/docs/plugins).
-
-**Cursor**, or any tool without its plugin system: copy the folders inside `skills/` into `~/.agents/skills/`. Codex, Gemini CLI and Cursor all read that folder. For one tool, use either this or its plugin, not both, or the skills may be listed twice.
+See [Install the skills](https://github.com/TungDinh09/Systems-Analysis-and-Design#install-the-skills) in the repository README. It covers Claude Code, Gemini CLI, Codex, Antigravity and Cursor.
 
 ## Manifests
 

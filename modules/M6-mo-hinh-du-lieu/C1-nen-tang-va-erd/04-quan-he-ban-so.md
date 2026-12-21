@@ -57,7 +57,7 @@ erDiagram
     Conversation |o--o{ AuditLog : "được ghi bởi"
     KnowledgeDocument ||--|{ DocumentChunk : "được chia thành"
 ```
-**Cách đọc:** mỗi đường là một quan hệ hai ngôi, nhãn là động từ; ký hiệu ở mỗi đầu cho biết bản số của thực thể **ở đầu đó**. Ví dụ `Beneficiary |o--o{ TransactionRequest`: một yêu cầu giao dịch có **không hoặc một** người nhận đã lưu (rỗng khi khóa thẻ, hoặc người nhận mới chưa lưu); một người nhận có **không hoặc nhiều** yêu cầu. Toàn bộ bản số khớp bảng 8.2 trong [sổ đăng ký](../../../case-study/bankassist.md). `KnowledgeDocument` không nối với khách – kho tri thức độc lập với dữ liệu khách hàng (thuận lợi cho bảo mật).
+**Cách đọc:** mỗi đường là một quan hệ hai ngôi, nhãn là động từ; ký hiệu ở mỗi đầu cho biết bản số của thực thể **ở đầu đó**. Ví dụ `Beneficiary |o--o{ TransactionRequest`: một yêu cầu giao dịch có **không hoặc một** người nhận đã lưu (rỗng khi khóa thẻ, hoặc người nhận mới chưa lưu); một người nhận có **không hoặc nhiều** yêu cầu. Toàn bộ bản số khớp bảng 8.2 trong [sổ đăng ký](../../case-study/bankassist.md). `KnowledgeDocument` không nối với khách – kho tri thức độc lập với dữ liệu khách hàng (thuận lợi cho bảo mật).
 
 **Câu hỏi bản số làm lộ quy tắc nghiệp vụ:**
 - `Conversation ||--o| HandoffRequest`: một phiên **tối đa một** lần chuyển giao. Nếu nhân viên trả khách về trợ lý rồi khách lại xin gặp nhân viên thì sao? → câu hỏi cho SH-03; nếu cho phép, bản số phải thành 0..*.

@@ -9,7 +9,7 @@
 - Nhận ra các quyết định phạm vi và ưu tiên đã định hình toàn bộ mô hình phía sau.
 
 ## 2. Bối cảnh
-Đây là khái niệm đầu tiên của chương "đầu–cuối": thay vì học kỹ thuật mới, ta **đọc lại toàn bộ BankAssist theo chuỗi**, nối các sản phẩm đã rải rác qua M1–M8. Mọi mã định danh lấy từ [sổ đăng ký case study](../../../case-study/bankassist.md).
+Đây là khái niệm đầu tiên của chương "đầu–cuối": thay vì học kỹ thuật mới, ta **đọc lại toàn bộ BankAssist theo chuỗi**, nối các sản phẩm đã rải rác qua M1–M8. Mọi mã định danh lấy từ [sổ đăng ký case study](../../case-study/bankassist.md).
 
 ## 3. Khái niệm cốt lõi
 Ba bước đầu của chuỗi biến **vấn đề kinh doanh** thành **yêu cầu kiểm chứng được**:

@@ -65,4 +65,4 @@ Ba nhóm cần nhớ:
 - Meadows, D. H. (2008). *Thinking in Systems: A Primer*, ch. 1.
 - Kendall, K. E., & Kendall, J. E. (2019). *Systems Analysis and Design* (10th ed.), ch. 2.
 - von Bertalanffy, L. (1968). *General System Theory*.
-- Đầy đủ: [references.md](../../../references.md).
+- Đầy đủ: [references.md](../../references.md).

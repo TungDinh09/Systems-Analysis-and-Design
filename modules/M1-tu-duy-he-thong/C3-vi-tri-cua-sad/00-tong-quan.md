@@ -41,4 +41,4 @@ flowchart TB
 - Ackoff, R. L. (1999). *Ackoff's Best*.
 - Dennis, Wixom & Roth (2018), ch. 1.
 - Sommerville (2015), ch. 1.
-- Đầy đủ: [references.md](../../../references.md).
+- Đầy đủ: [references.md](../../references.md).

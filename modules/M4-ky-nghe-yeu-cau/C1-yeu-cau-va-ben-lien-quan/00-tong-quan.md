@@ -40,7 +40,7 @@ flowchart TB
 
 ## Kiến thức liên quan
 - [Chương 2 – Thu thập và quản lý yêu cầu](../C2-thu-thap-va-quan-ly-yeu-cau/00-tong-quan.md).
-- [Sổ đăng ký case study](../../../case-study/bankassist.md) – danh sách BR, FR, NFR, CON, ASM, SH đầy đủ.
+- [Sổ đăng ký case study](../../case-study/bankassist.md) – danh sách BR, FR, NFR, CON, ASM, SH đầy đủ.
 
 ## Tài liệu tham khảo chính
 - ISO/IEC/IEEE 29148:2018 – Requirements engineering.

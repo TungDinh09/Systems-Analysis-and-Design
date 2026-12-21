@@ -70,7 +70,7 @@ flowchart TB
 ```
 **Cách đọc:** mũi tên nghĩa là "gồm có". Chỉ "4 Giao dịch" được mở ra một cấp, minh họa nguyên tắc **chỉ mở chỗ cần xem**. Ba khối lá là **thành phần** ở mức chi tiết này; năm hệ thống con còn lại tạm được coi là hộp đen.
 
-**Tính tương đối trong thực tế:** "Xác thực OTP" là thành phần khi nhìn BankAssist tổng thể. Khi đội bảo mật thiết kế nó (sinh mã, thời hạn 5 phút, giới hạn 3 lần sai – xem RULE-04 trong [case study](../../../case-study/bankassist.md)), nó trở thành **hệ thống con** cần phân rã tiếp.
+**Tính tương đối trong thực tế:** "Xác thực OTP" là thành phần khi nhìn BankAssist tổng thể. Khi đội bảo mật thiết kế nó (sinh mã, thời hạn 5 phút, giới hạn 3 lần sai – xem RULE-04 trong [case study](../../case-study/bankassist.md)), nó trở thành **hệ thống con** cần phân rã tiếp.
 
 ## 7. Ứng dụng
 - **Sơ đồ cho lãnh đạo:** dừng sớm, dùng ít thành phần lớn.
@@ -110,7 +110,7 @@ flowchart TB
 - [Trừu tượng hóa và mức chi tiết](../../M2-phan-ra-he-thong/C1-tu-duy-phan-ra/03-truu-tuong-hoa-abstraction.md).
 - [Tính module](../../M2-phan-ra-he-thong/C1-tu-duy-phan-ra/06-tinh-module-modularity.md) – hộp đen là nền của module.
 - [UML Component Diagram](../../M7-uml/C1-tong-quan-va-so-do-cau-truc/04-component-diagram.md), [C4 Component](../../M8-kien-truc/C3-c4-va-trien-khai/04-c4-component-code.md).
-- Nguồn: Parnas (1972), Kendall & Kendall (2019) ch. 2. Xem [references.md](../../../references.md).
+- Nguồn: Parnas (1972), Kendall & Kendall (2019) ch. 2. Xem [references.md](../../references.md).
 
 ---
 [⬅️ Hệ thống con](02-he-thong-con-subsystem.md) · [➡️ Môi trường](04-moi-truong-environment.md)

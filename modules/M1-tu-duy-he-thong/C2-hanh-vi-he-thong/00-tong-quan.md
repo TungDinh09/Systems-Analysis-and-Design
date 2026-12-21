@@ -45,4 +45,4 @@ flowchart LR
 - Meadows, D. H. (2008). *Thinking in Systems*, ch. 1–2.
 - Wiener, N. (1948). *Cybernetics*.
 - Kendall & Kendall (2019), ch. 2.
-- Đầy đủ: [references.md](../../../references.md).
+- Đầy đủ: [references.md](../../references.md).

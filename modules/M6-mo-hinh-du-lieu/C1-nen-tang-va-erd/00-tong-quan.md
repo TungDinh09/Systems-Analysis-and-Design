@@ -34,7 +34,7 @@ flowchart LR
 
 ## Kiến thức liên quan
 - [Chương 2 – Cơ sở dữ liệu quan hệ](../C2-co-so-du-lieu-quan-he/00-tong-quan.md).
-- [Sổ đăng ký case study – mục 8](../../../case-study/bankassist.md).
+- [Sổ đăng ký case study – mục 8](../../case-study/bankassist.md).
 
 ## Tài liệu tham khảo chính
 - Chen, P. P. (1976). The entity-relationship model – toward a unified view of data. *ACM TODS*, 1(1).

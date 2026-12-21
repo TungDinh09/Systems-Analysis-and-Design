@@ -50,4 +50,4 @@ flowchart LR
 
 ## Tài liệu tham khảo chính
 - DeMarco (1978); Gane & Sarson (1979); Dennis, Wixom & Roth (2018) ch. 4–5; PMI (2019).
-- Đầy đủ: [references.md](../../../references.md).
+- Đầy đủ: [references.md](../../references.md).

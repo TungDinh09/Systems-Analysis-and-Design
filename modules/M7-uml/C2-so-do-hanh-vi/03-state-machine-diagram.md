@@ -61,7 +61,7 @@ stateDiagram-v2
     Rejected --> [*]
     Cancelled --> [*]
 ```
-**Cách đọc:** mỗi hộp là một trạng thái trong [sổ đăng ký](../../../case-study/bankassist.md) mục 9; nhãn mũi tên theo dạng `sự kiện [điều kiện] / hành động`. `AwaitingOtp` là **trạng thái hợp thành** chứa vòng nhập mã; `after(5 phút)` là **sự kiện thời gian** (RULE-04). Ba nhánh ra từ `Draft` theo loại yêu cầu thể hiện RULE-05 (khóa thẻ không OTP, mở khóa cần OTP) – đây là các chuyển trạng thái được bổ sung sau [kiểm tra nhất quán ở M6](../../M6-mo-hinh-du-lieu/C3-tu-dien-du-lieu-crud/03-du-lieu-va-quy-trinh.md). Ngưỡng RULE-02 (xác nhận lại người nhận) là hành động trong luồng hội thoại trước khi phát hành OTP, không phải trạng thái riêng.
+**Cách đọc:** mỗi hộp là một trạng thái trong [sổ đăng ký](../../case-study/bankassist.md) mục 9; nhãn mũi tên theo dạng `sự kiện [điều kiện] / hành động`. `AwaitingOtp` là **trạng thái hợp thành** chứa vòng nhập mã; `after(5 phút)` là **sự kiện thời gian** (RULE-04). Ba nhánh ra từ `Draft` theo loại yêu cầu thể hiện RULE-05 (khóa thẻ không OTP, mở khóa cần OTP) – đây là các chuyển trạng thái được bổ sung sau [kiểm tra nhất quán ở M6](../../M6-mo-hinh-du-lieu/C3-tu-dien-du-lieu-crud/03-du-lieu-va-quy-trinh.md). Ngưỡng RULE-02 (xác nhận lại người nhận) là hành động trong luồng hội thoại trước khi phát hành OTP, không phải trạng thái riêng.
 
 **Giá trị phát hiện lỗi:** sự kiện "mã đúng" đến khi đối tượng đang ở `Cancelled` (khách nhập mã sau 5 phút) → không có chuyển khớp → **bị bỏ qua**, lệnh không được gửi. Lập trình theo đúng máy trạng thái này chặn được lỗi "chấp nhận OTP đã hết hạn".
 

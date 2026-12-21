@@ -47,7 +47,7 @@ Kiểm tra một ứng viên có là thực thể không:
 | Liên kết (associative) | Biểu diễn quan hệ nhiều–nhiều có thuộc tính | (xem [quan hệ](04-quan-he-ban-so.md)) |
 
 ## 6. Minh họa: bộ thực thể khái niệm BankAssist
-Mười một thực thể trong [sổ đăng ký](../../../case-study/bankassist.md) (mục 8.1, 8.3):
+Mười một thực thể trong [sổ đăng ký](../../case-study/bankassist.md) (mục 8.1, 8.3):
 | Thực thể | Định danh | Một số thuộc tính | Loại |
 |---|---|---|---|
 | `Customer` | `customerId` | `coreBankingRef` | Mạnh – chỉ lưu tham chiếu, không sao chép hồ sơ |

@@ -35,7 +35,7 @@ Một hệ thống là **dữ liệu + hành vi trên dữ liệu**. Hai mô hì
 | Truy vết thuộc tính | Từ điển dữ liệu |
 
 ## 6. Minh họa: kiểm tra chéo BankAssist
-**Quy tắc 1 – kho ↔ thực thể** (theo [sổ đăng ký](../../../case-study/bankassist.md) mục 7.2): D1 ↔ `Conversation`, `Message`; D2 ↔ `KnowledgeDocument`, `DocumentChunk`; D3 ↔ `Beneficiary`; D4 ↔ `TransactionRequest`, `OtpChallenge`; D5 ↔ `AuditLog`; D6 ↔ `Feedback`; D7 ↔ `HandoffRequest`. **`Customer` không thuộc kho nào** → phát hiện: hoặc thêm `Customer` vào D1 (bảng tham chiếu khách tạo khi khách chat lần đầu), hoặc ghi rõ đó là tham chiếu tới Core Banking. Giáo trình chọn cách thứ nhất: `Customer` được lưu cùng D1.
+**Quy tắc 1 – kho ↔ thực thể** (theo [sổ đăng ký](../../case-study/bankassist.md) mục 7.2): D1 ↔ `Conversation`, `Message`; D2 ↔ `KnowledgeDocument`, `DocumentChunk`; D3 ↔ `Beneficiary`; D4 ↔ `TransactionRequest`, `OtpChallenge`; D5 ↔ `AuditLog`; D6 ↔ `Feedback`; D7 ↔ `HandoffRequest`. **`Customer` không thuộc kho nào** → phát hiện: hoặc thêm `Customer` vào D1 (bảng tham chiếu khách tạo khi khách chat lần đầu), hoặc ghi rõ đó là tham chiếu tới Core Banking. Giáo trình chọn cách thứ nhất: `Customer` được lưu cùng D1.
 
 **Quy tắc 4 – vòng đời `TransactionRequest` ↔ tiến trình DFD mức 1 của P5:**
 ```mermaid
@@ -54,7 +54,7 @@ stateDiagram-v2
     Rejected --> [*]
     Cancelled --> [*]
 ```
-**Cách đọc:** mỗi hình là một trạng thái trong [sổ đăng ký](../../../case-study/bankassist.md) mục 9; nhãn mũi tên ghi **tiến trình DFD mức 1** gây ra chuyển trạng thái. Mọi chuyển trạng thái đều có tiến trình chịu trách nhiệm ✓. Câu hỏi phát hiện được: **khóa thẻ** (RULE-05, không OTP) đi `RiskChecking → AwaitingOtp`? Không – khóa thẻ không qua kiểm tra rủi ro chuyển tiền và không cần OTP, nên cần thêm chuyển `Draft → Submitted` do 5.5 thực hiện; mở khóa thẻ cần OTP nhưng không qua chấm điểm rủi ro, nên cần thêm `Draft → AwaitingOtp`. Hai chuyển này đã được bổ sung vào [sổ đăng ký](../../../case-study/bankassist.md) mục 9 và được vẽ đầy đủ ở [State Machine Diagram](../../M7-uml/C2-so-do-hanh-vi/03-state-machine-diagram.md). Ký pháp State Machine đầy đủ ở [M7](../../M7-uml/C2-so-do-hanh-vi/03-state-machine-diagram.md).
+**Cách đọc:** mỗi hình là một trạng thái trong [sổ đăng ký](../../case-study/bankassist.md) mục 9; nhãn mũi tên ghi **tiến trình DFD mức 1** gây ra chuyển trạng thái. Mọi chuyển trạng thái đều có tiến trình chịu trách nhiệm ✓. Câu hỏi phát hiện được: **khóa thẻ** (RULE-05, không OTP) đi `RiskChecking → AwaitingOtp`? Không – khóa thẻ không qua kiểm tra rủi ro chuyển tiền và không cần OTP, nên cần thêm chuyển `Draft → Submitted` do 5.5 thực hiện; mở khóa thẻ cần OTP nhưng không qua chấm điểm rủi ro, nên cần thêm `Draft → AwaitingOtp`. Hai chuyển này đã được bổ sung vào [sổ đăng ký](../../case-study/bankassist.md) mục 9 và được vẽ đầy đủ ở [State Machine Diagram](../../M7-uml/C2-so-do-hanh-vi/03-state-machine-diagram.md). Ký pháp State Machine đầy đủ ở [M7](../../M7-uml/C2-so-do-hanh-vi/03-state-machine-diagram.md).
 
 **Quy tắc 5 – RULE-02 cần "người nhận mới":** dữ liệu nào cho biết? `TransactionRequest.beneficiaryId` rỗng với chuyển tiền → người nhận chưa lưu → "mới". Nhưng nếu khách vừa lưu người nhận 1 phút trước rồi chuyển? Theo định nghĩa này thì **không** mới → lỗ hổng rủi ro. Cần SH-05 định nghĩa (ví dụ "lưu dưới 24 giờ cũng tính là mới") và thêm dùng `Beneficiary.createdAt`. Đây đúng là vấn đề mở từ [workshop](../../M4-ky-nghe-yeu-cau/C2-thu-thap-va-quan-ly-yeu-cau/03-hoi-thao-workshop.md).
 

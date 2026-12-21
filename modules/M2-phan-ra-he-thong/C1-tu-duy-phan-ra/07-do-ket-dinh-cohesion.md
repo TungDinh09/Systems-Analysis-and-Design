@@ -51,7 +51,7 @@ Mức 1–3 được coi là **kém**, 4–5 **trung bình**, 6–7 **tốt**. T
 
 Kết dính thấp (gom theo "kênh", gần mức logic), và logic chuyển tiền bị **lặp hai lần**.
 
-**Phương án B – chia theo chức năng** (phương án trong [case study](../../../case-study/bankassist.md)): 1 Hội thoại, 2 Hiểu ngôn ngữ, 3 Tri thức, 4 Giao dịch, 5 Chuyển giao, 6 Giám sát. Mỗi module mô tả được bằng một câu không có "và": kết dính chức năng.
+**Phương án B – chia theo chức năng** (phương án trong [case study](../../case-study/bankassist.md)): 1 Hội thoại, 2 Hiểu ngôn ngữ, 3 Tri thức, 4 Giao dịch, 5 Chuyển giao, 6 Giám sát. Mỗi module mô tả được bằng một câu không có "và": kết dính chức năng.
 
 **Kiểm tra sâu hơn – module "4 Giao dịch":** gồm tra cứu, chuyển tiền, thẻ, OTP, rủi ro, danh bạ. Câu mô tả: "thực hiện an toàn các thao tác trên tài khoản và thẻ" – vẫn một mục đích (an toàn tài chính), nên chấp nhận được ở mức hệ thống con. Ở mức chi tiết hơn, mỗi phần con lại phải đạt kết dính chức năng.
 

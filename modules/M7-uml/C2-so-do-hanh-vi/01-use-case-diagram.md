@@ -76,7 +76,7 @@ flowchart LR
     U6 --- TH
     U7 --- CC
 ```
-**Cách đọc:** hình người là tác nhân chính bên trái; hộp «actor» bên phải là tác nhân phụ (hệ thống ngoài); các elip trong khung "BankAssist" là use case; đường liền là association; mũi tên nét đứt «include» đi **từ** UC-04, UC-06 **tới** UC-10 (luôn xác thực OTP); «extend» đi **từ** UC-11 **tới** UC-04 (luồng thay thế 8a: gợi ý lưu người nhận). Mermaid xấp xỉ: elip bằng khối bo tròn, hình người bằng biểu tượng. Tác nhân và use case khớp [sổ đăng ký](../../../case-study/bankassist.md) mục 3 và 5; Nhân viên CSKH (EX-02) không xuất hiện vì tương tác qua Nền tảng tổng đài; LLM Provider không được vẽ vì là chi tiết hiện thực bên trong, không phải bên muốn đạt mục tiêu – một lựa chọn phổ biến (một số tác giả vẫn vẽ hệ thống ngoài được gọi).
+**Cách đọc:** hình người là tác nhân chính bên trái; hộp «actor» bên phải là tác nhân phụ (hệ thống ngoài); các elip trong khung "BankAssist" là use case; đường liền là association; mũi tên nét đứt «include» đi **từ** UC-04, UC-06 **tới** UC-10 (luôn xác thực OTP); «extend» đi **từ** UC-11 **tới** UC-04 (luồng thay thế 8a: gợi ý lưu người nhận). Mermaid xấp xỉ: elip bằng khối bo tròn, hình người bằng biểu tượng. Tác nhân và use case khớp [sổ đăng ký](../../case-study/bankassist.md) mục 3 và 5; Nhân viên CSKH (EX-02) không xuất hiện vì tương tác qua Nền tảng tổng đài; LLM Provider không được vẽ vì là chi tiết hiện thực bên trong, không phải bên muốn đạt mục tiêu – một lựa chọn phổ biến (một số tác giả vẫn vẽ hệ thống ngoài được gọi).
 
 ## 7. Ứng dụng
 - Thống nhất phạm vi với bên liên quan (cùng Context Diagram).

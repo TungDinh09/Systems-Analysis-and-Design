@@ -100,7 +100,7 @@ flowchart LR
 - Tiếp theo: [Cơ chế điều khiển](02-co-che-dieu-khien-control.md) – vòng cân bằng được thiết kế có chủ đích.
 - [Hệ thống mở và đóng](03-he-thong-mo-dong-open-closed.md).
 - [Bảo trì](../../M3-sdlc/C1-cac-giai-doan-sdlc/08-bao-tri.md) – vòng phản hồi ở cấp vòng đời dự án.
-- Nguồn: Meadows (2008) ch. 1–2; Wiener (1948). Xem [references.md](../../../references.md).
+- Nguồn: Meadows (2008) ch. 1–2; Wiener (1948). Xem [references.md](../../references.md).
 
 ---
 [⬅️ Tổng quan chương](00-tong-quan.md) · [➡️ Cơ chế điều khiển](02-co-che-dieu-khien-control.md)

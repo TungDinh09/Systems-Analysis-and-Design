@@ -1,76 +1,145 @@
-# Giáo trình tự học Phân tích và Thiết kế Hệ thống (Systems Analysis and Design – SA&D)
+# Systems Analysis and Design
 
-Bộ giáo trình tiếng Việt dành cho người tự học, đi từ tư duy hệ thống nền tảng tới kiến trúc và tích hợp đầu–cuối. Toàn bộ ví dụ xoay quanh **một case study xuyên suốt: BankAssist** – trợ lý AI của một ngân hàng số hư cấu – để bạn thấy mọi kỹ thuật áp dụng lên **cùng một hệ thống**.
+**English** · [Tiếng Việt](README-vi.md)
 
-- **Bắt đầu ở đâu:** đọc [Lộ trình](roadmap.md) để chọn nhịp học, sau đó mở [Module 1](modules/M1-tu-duy-he-thong/README.md).
-- **Tra cứu:** [Thuật ngữ](glossary.md) · [Tài liệu tham khảo](references.md) · [Case study BankAssist](case-study/bankassist.md).
+This repository has two independent parts:
 
-## 1. Giáo trình gồm gì
-| Module | Chủ đề | Chương |
+| Part | What it is | Where |
 |---|---|---|
-| [M1](modules/M1-tu-duy-he-thong/README.md) | Tư duy hệ thống và khái niệm nền tảng | 3 |
-| [M2](modules/M2-phan-ra-he-thong/README.md) | Giải quyết vấn đề và phân rã hệ thống | 2 |
-| [M3](modules/M3-sdlc/README.md) | Vòng đời phát triển hệ thống (SDLC) | 2 |
-| [M4](modules/M4-ky-nghe-yeu-cau/README.md) | Kỹ nghệ yêu cầu | 3 |
-| [M5](modules/M5-mo-hinh-quy-trinh/README.md) | Mô hình hóa quy trình | 3 |
-| [M6](modules/M6-mo-hinh-du-lieu/README.md) | Mô hình hóa dữ liệu | 3 |
-| [M7](modules/M7-uml/README.md) | UML – đủ 14 sơ đồ | 3 |
-| [M8](modules/M8-kien-truc/README.md) | Kiến trúc hệ thống | 3 |
-| [M9](modules/M9-tich-hop/README.md) | Tích hợp đầu–cuối | 2 |
+| **Skills** | Agent skills and commands that gather requirements, decompose systems and draw 33 kinds of diagram | [plugins/system-analysis-design/](plugins/system-analysis-design/README.md) |
+| **Lessons** | A self-study course in Vietnamese: 9 modules, 126 concepts, one running case study | [modules/](modules/README.md) |
 
-Tổng cộng 24 chương, 126 khái niệm, khoảng 25–26 giờ đọc kỹ. Chi tiết thứ tự, thời lượng và nhịp học ở [roadmap.md](roadmap.md).
+You can use the skills without reading the lessons, and the other way round.
 
-## 2. Cấu trúc thư mục
+## Install the skills
+
+Only Claude Code has been tested. The steps for the other tools follow their documentation.
+
+First get the repository, then run the commands for your tool from its root:
+
 ```
-README.md            ← file này: tổng quan và cách dùng
-roadmap.md           ← bản đồ kiến thức, thứ tự, nhịp học
-glossary.md          ← thuật ngữ Anh – Việt, có liên kết tới file giải thích
-references.md        ← mọi nguồn được trích
-case-study/
-  bankassist.md      ← sổ đăng ký case study: mọi mã định danh (BR, FR, UC, P, D, CT, ADR…)
-modules/
-  M1-…/              ← mỗi module một thư mục
-    README.md        ← danh sách chương, "sau module này bạn có thể"
-    C1-…/            ← mỗi chương một thư mục
-      00-tong-quan.md      ← mục tiêu chương, danh sách khái niệm, sơ đồ quan hệ, tóm tắt, tham khảo
-      01-<khái-niệm>.md    ← mỗi khái niệm một file
-      02-<khái-niệm>.md
-      …
+git clone https://github.com/TungDinh09/Systems-Analysis-and-Design.git
+cd Systems-Analysis-and-Design
 ```
 
-## 3. Cấu trúc một file khái niệm
-Mọi file khái niệm có cùng 11 mục, để bạn biết tìm gì ở đâu:
-| # | Mục | Dùng để |
+### Claude Code
+
+```
+claude plugin marketplace add ./
+claude plugin install system-analysis-design@sad-skills
+```
+
+### Gemini CLI
+
+```
+gemini extensions install ./plugins/system-analysis-design
+```
+
+### Codex
+
+```
+codex plugin marketplace add ./
+```
+
+Then install the plugin from that marketplace in the app.
+
+### Antigravity
+
+With the Antigravity CLI:
+
+```
+agy plugin validate ./plugins/system-analysis-design
+agy plugin install ./plugins/system-analysis-design
+```
+
+With the app only, copy the plugin folder.
+
+Windows (PowerShell):
+
+```powershell
+New-Item -ItemType Directory -Force "$HOME\.gemini\config\plugins"
+Copy-Item -Recurse -Force .\plugins\system-analysis-design "$HOME\.gemini\config\plugins\"
+```
+
+macOS or Linux:
+
+```bash
+mkdir -p ~/.gemini/config/plugins
+cp -R ./plugins/system-analysis-design ~/.gemini/config/plugins/
+```
+
+### Cursor and other tools
+
+Copy the folders inside `plugins/system-analysis-design/skills/` into one of these:
+
+| Folder | Scope |
+|---|---|
+| `~/.agents/skills/` | All projects; read by Cursor, Codex, Gemini CLI and Antigravity |
+| `<project>/.agents/skills/` | One project |
+| `~/.gemini/config/skills/` | All projects, Antigravity only |
+
+For each tool, use either the plugin or the copied skills, not both, or the skills may be listed twice. Copies do not update themselves: copy again after the skills change.
+
+## Use the skills
+
+Open the project you want to analyse and describe the task, or name a skill:
+
+| Skill | Use it to | Related lessons |
 |---|---|---|
-| 1 | Mục tiêu học tập | Biết sẽ học được gì |
-| 2 | Bối cảnh | Hiểu vì sao khái niệm tồn tại |
-| 3 | Khái niệm cốt lõi | Định nghĩa, ký pháp |
-| 4 | Nguyên lý hoạt động | Cách nó vận hành, quy tắc |
-| 5 | Phân loại | Các dạng, biến thể |
-| 6 | Minh họa | Sơ đồ/ví dụ trên BankAssist, kèm "Cách đọc" |
-| 7 | Ứng dụng | Dùng khi nào trong thực tế |
-| 8 | So sánh | Phân biệt với khái niệm dễ nhầm |
-| 9 | Lỗi tư duy phổ biến | Tránh sai lầm thường gặp |
-| 10 | Tóm tắt | Ôn nhanh + "Kỹ năng thực hành cần đạt" |
-| 11 | Kiến thức liên quan | Liên kết khái niệm khác và nguồn |
+| `gather-system-requirements` | Interview you, then write and check requirements | [M4](modules/M4-ky-nghe-yeu-cau/README.md) |
+| `decompose-system` | Split a system or project into parts with clear boundaries | [M2](modules/M2-phan-ra-he-thong/README.md) |
+| `draw-system-diagram` | Choose, draw, name and split diagrams in Mermaid | [M2](modules/M2-phan-ra-he-thong/README.md), [M5](modules/M5-mo-hinh-quy-trinh/README.md)–[M8](modules/M8-kien-truc/README.md) |
+| `plan-sdlc` | Check feasibility and choose a development model | [M3](modules/M3-sdlc/README.md) |
+| `choose-architecture` | Compare architecture styles and record the decision | [M8](modules/M8-kien-truc/README.md) |
+| `track-system-analysis` | Check progress, names, links and consistency of the charts | [M9](modules/M9-tich-hop/README.md) |
 
-Đầu mỗi file có: vị trí (module · chương · khái niệm k/n), **nhãn [Cốt lõi] hoặc [Mở rộng]**, "Cần đọc trước", và thanh điều hướng trước/sau (lặp lại ở cuối file).
+A typical order in Claude Code:
 
-## 4. Cách dùng hiệu quả
-1. **Đi theo thứ tự** trong [roadmap.md](roadmap.md); lần đầu có thể bỏ các khái niệm [Mở rộng].
-2. **Mở song song [case study](case-study/bankassist.md)** – mọi mã như FR-06, UC-04, P5, CT-03 đều tra được ở đó.
-3. **Tự vẽ lại** sơ đồ ở mục 6 trước khi đọc phần "Cách đọc" – đây là cách học hiệu quả nhất với SA&D.
-4. **Dùng dòng "Kỹ năng thực hành cần đạt"** để tự đánh giá: áp dụng được cho một hệ thống khác chưa?
-5. **Tra [glossary.md](glossary.md)** khi gặp thuật ngữ quên nghĩa.
+```
+/system-analysis-design:gather-system-requirements <your idea or a document>
+/system-analysis-design:diagram-plan <requirements file>
+/system-analysis-design:analysis-status
+```
 
-## 5. Quy ước
-- **Ngôn ngữ:** tiếng Việt; thuật ngữ tiếng Anh ghi kèm ở lần xuất hiện đầu tiên; tên thực thể/lớp giữ tiếng Anh (`TransactionRequest`) cho khớp mã nguồn.
-- **Ký pháp:** theo chuẩn quốc tế (UML 2.5.1, BPMN 2.0.2, DMN, Crow's Foot, Gane–Sarson, C4), chú giải tiếng Việt.
-- **Mức DFD:** Context Diagram → DFD mức 0 (lần phân rã đầu tiên) → mức 1, theo Dennis, Wixom & Roth và Kendall & Kendall. Tài liệu khác có thể gọi sơ đồ ngữ cảnh là "mức 0".
-- **Sơ đồ:** vẽ bằng Mermaid để xem được trực tiếp trên GitHub/VS Code. Mermaid không có ký pháp riêng cho DFD, BPMN, một số sơ đồ UML; những sơ đồ đó là **bản xấp xỉ**, và mỗi file ghi rõ chỗ khác với ký pháp chuẩn.
-- **Số liệu:** ngân hàng, sản phẩm và số liệu BankAssist đều hư cấu; giá trị "minh họa" được ghi rõ.
+`diagram-plan` only proposes charts; drawing starts after you confirm the numbers. Charts are saved in `docs/analysis/` of the project you have open.
 
-## 6. Hỗ trợ học tập
-- Giáo trình **không tự đưa bài tập, câu hỏi kiểm tra hay bài thi**.
-- Khi bạn muốn: có thể yêu cầu giảng giải thêm, bài tập cho một khái niệm, gợi ý từng bước, đáp án, hoặc nhận xét bài làm (sơ đồ, đặc tả, ADR…) theo góc nhìn của một Systems Analyst/Architect.
-- Đáp án chỉ đưa ra khi bạn yêu cầu, để bạn có thời gian tự giải.
+All 40 commands, and how to call them in each tool, are in [COMMANDS.md](plugins/system-analysis-design/COMMANDS.md).
+
+## Find the knowledge
+
+The lessons are written in Vietnamese. Start with the [roadmap](modules/roadmap.md), or go straight to a topic:
+
+| Folder | Topic |
+|---|---|
+| [M1-tu-duy-he-thong](modules/M1-tu-duy-he-thong/README.md) | Systems thinking: system, boundary, input–process–output, feedback |
+| [M2-phan-ra-he-thong](modules/M2-phan-ra-he-thong/README.md) | Decomposition: cohesion, coupling, context diagram, FDD, WBS |
+| [M3-sdlc](modules/M3-sdlc/README.md) | Development life cycle: phases, Waterfall, Spiral, Agile, prototyping |
+| [M4-ky-nghe-yeu-cau](modules/M4-ky-nghe-yeu-cau/README.md) | Requirements: elicitation, use cases, user stories, RTM |
+| [M5-mo-hinh-quy-trinh](modules/M5-mo-hinh-quy-trinh/README.md) | Process models: flowchart, DFD, BPMN, decision tables |
+| [M6-mo-hinh-du-lieu](modules/M6-mo-hinh-du-lieu/README.md) | Data models: ERD, normalization, data dictionary, CRUD |
+| [M7-uml](modules/M7-uml/README.md) | All 14 UML diagrams |
+| [M8-kien-truc](modules/M8-kien-truc/README.md) | Architecture: styles, ADR, C4, deployment |
+| [M9-tich-hop](modules/M9-tich-hop/README.md) | End-to-end analysis, traceability, consistency |
+
+| Reference | Contents |
+|---|---|
+| [modules/README.md](modules/README.md) | How the course is organised and how to study it |
+| [modules/roadmap.md](modules/roadmap.md) | Reading order, time needed, three study paces |
+| [modules/glossary.md](modules/glossary.md) | English–Vietnamese terms, linked to the lessons |
+| [modules/references.md](modules/references.md) | Books, papers and standards cited |
+| [modules/case-study/bankassist.md](modules/case-study/bankassist.md) | BankAssist, the fictional bank assistant used in the examples |
+
+## Repository layout
+
+```
+README.md, README-vi.md        this guide, in English and Vietnamese
+modules/                       lessons M1–M9, roadmap, glossary, references, case study
+plugins/system-analysis-design/
+  skills/                      the six skills
+  commands/                    the 40 commands
+  shared/                      rules copied into the skills
+  scripts/                     package checks and generators
+.claude-plugin/, .agents/, .cursor-plugin/   marketplace files
+```
+
+To change the skills, read the [package README](plugins/system-analysis-design/README.md) first: some files are generated or copied.

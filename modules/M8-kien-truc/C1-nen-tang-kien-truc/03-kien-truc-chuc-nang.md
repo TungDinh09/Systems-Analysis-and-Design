@@ -60,7 +60,7 @@ flowchart LR
 ```
 **Cách đọc:** trái là khối chức năng (công nghệ trung lập), phải là container (đơn vị triển khai). Khối 3 trải trên hai container: tìm kiếm/sinh câu trả lời trong Assistant Backend, quản lý kho (3.3) trong Knowledge Admin Portal. Khối 4 tách riêng vì bảo mật (ADR-01).
 
-**Ma trận kiểm tra** (rút gọn từ [bảng ánh xạ](../../../case-study/bankassist.md) mục 11):
+**Ma trận kiểm tra** (rút gọn từ [bảng ánh xạ](../../case-study/bankassist.md) mục 11):
 | Khối | Process DFD | Container | Nhận xét |
 |---|---|---|---|
 | 1 | P1 | CT-01, CT-02 | ✓ |

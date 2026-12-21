@@ -27,7 +27,7 @@ Năm 1974, Edsger Dijkstra viết bài *On the role of scientific thought*, đ�
 - **Phân công:** chuyên gia mỗi lĩnh vực làm phần của mình.
 - **Tái sử dụng:** phần chỉ lo một việc dễ dùng lại.
 
-**Mối quan tâm cắt ngang (Cross-cutting concerns):** có những mối quan tâm **xuất hiện ở khắp nơi**, không gói gọn được vào một khối: bảo mật, ghi nhật ký kiểm toán, xử lý lỗi, đo hiệu năng. Cách xử lý thường là tách chúng thành **dịch vụ dùng chung** hoặc **cơ chế chung** (ví dụ: mọi khối phát sự kiện, một dịch vụ kiểm toán riêng thu thập – xem ADR-02 trong [case study](../../../case-study/bankassist.md)).
+**Mối quan tâm cắt ngang (Cross-cutting concerns):** có những mối quan tâm **xuất hiện ở khắp nơi**, không gói gọn được vào một khối: bảo mật, ghi nhật ký kiểm toán, xử lý lỗi, đo hiệu năng. Cách xử lý thường là tách chúng thành **dịch vụ dùng chung** hoặc **cơ chế chung** (ví dụ: mọi khối phát sự kiện, một dịch vụ kiểm toán riêng thu thập – xem ADR-02 trong [case study](../../case-study/bankassist.md)).
 
 Liên hệ: nguyên lý **trách nhiệm đơn nhất (Single Responsibility Principle)** của Robert C. Martin – "một module chỉ nên có một lý do để thay đổi" – là cách diễn đạt SoC ở mức lớp/module.
 

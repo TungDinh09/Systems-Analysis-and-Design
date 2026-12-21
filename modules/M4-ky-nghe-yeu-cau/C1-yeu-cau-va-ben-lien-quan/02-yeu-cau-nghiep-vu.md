@@ -40,7 +40,7 @@ Thường viết dưới dạng **mục tiêu SMART**: Cụ thể (Specific), Đ
 
 BR-01 là mục tiêu SMART đầy đủ (có con số, có thời hạn). BR-02, BR-03, BR-04 cần **cột "Đo bằng"** để trở thành đo được – đây là việc nhà phân tích làm cùng nhà tài trợ.
 
-**Truy vết xuống (theo cột "Truy vết về" trong [sổ đăng ký case study](../../../case-study/bankassist.md)):** BR-01 ← FR-03 (hỏi đáp), FR-04 (tra số dư), FR-10 (khóa thẻ)…; BR-03 ← FR-08 (OTP), FR-09 (kiểm tra rủi ro), FR-10; BR-04 ← FR-08, FR-13 (nhật ký kiểm toán), cùng NFR-03, NFR-04.
+**Truy vết xuống (theo cột "Truy vết về" trong [sổ đăng ký case study](../../case-study/bankassist.md)):** BR-01 ← FR-03 (hỏi đáp), FR-04 (tra số dư), FR-10 (khóa thẻ)…; BR-03 ← FR-08 (OTP), FR-09 (kiểm tra rủi ro), FR-10; BR-04 ← FR-08, FR-13 (nhật ký kiểm toán), cùng NFR-03, NFR-04.
 
 ## 7. Ứng dụng
 - **Phạm vi:** đề xuất chức năng mới → hỏi "nó phục vụ BR nào?".
