@@ -1,6 +1,6 @@
 # System Analysis & Design skills
 
-Agent skills and slash commands for Claude Code, Codex, Gemini CLI, Cursor and Antigravity. Status: only Claude Code is load-tested; support for Codex, Gemini CLI, Cursor and Antigravity follows their documentation and is untested.
+Agent skills and slash commands for Claude Code, Codex, Gemini CLI, Cursor and Antigravity. Status: Claude Code is load-tested; for Codex, installing and listing the skills is tested (CLI 0.180.0); support for Gemini CLI, Cursor and Antigravity follows their documentation and is untested.
 
 | Skill | Use it to |
 |---|---|
@@ -19,13 +19,14 @@ Agent skills and slash commands for Claude Code, Codex, Gemini CLI, Cursor and A
 |---|---|
 | Claude Code | `/system-analysis-design:dfd docs/requirements.md` (the bare `/dfd` is not resolved) |
 | Gemini CLI | `/dfd docs/requirements.md` |
-| Codex | `$draw-system-diagram dfd docs/requirements.md` |
+| Codex | `$system-analysis-design:dfd docs/requirements.md` |
 | Cursor | `/draw-system-diagram dfd docs/requirements.md` |
 | Antigravity | `/draw-system-diagram dfd docs/requirements.md` (the plugin documentation lists no `commands/` component, so do not expect `/dfd`) |
 
 - A type command draws one chart. A group command only writes a plan; drawing starts after you confirm the numbers.
 - Charts go to `docs/analysis/diagrams/`, tracked in `docs/analysis/index.md` (Title, Type, File, Parent, Status, Sources).
-- Commands are hidden from the model (`disable-model-invocation`), so they add almost no always-on tokens (see [Token cost](#token-cost)).
+- In Codex each command is a skill, generated in `../codex/system-analysis-design/`, because Codex does not read `commands/`. The model sees their names and can choose them.
+- In Claude Code, commands are hidden from the model (`disable-model-invocation`), so they add almost no always-on tokens (see [Token cost](#token-cost)).
 
 ## Install
 
@@ -35,7 +36,7 @@ See [Install the skills](https://github.com/TungDinh09/Systems-Analysis-and-Desi
 
 | File | Read by |
 |---|---|
-| `plugin.json` | Codex, Cursor, Antigravity (Agent Plugins standard) |
+| `plugin.json` | Cursor, Antigravity (Agent Plugins standard); copied into the Codex plugin |
 | `.claude-plugin/plugin.json` | Claude Code |
 | `gemini-extension.json` | Gemini CLI |
 
@@ -73,5 +74,6 @@ Do not add `CLAUDE.md`, `AGENTS.md` or `GEMINI.md` here. They can load in every 
 - Rules for all skills: edit the files in `shared/`, never the copies, then run `python scripts/check_package.py --sync`. Each skill has a copy because some tools let a skill read only its own folder.
 - Skill descriptions load in every session, and some tools cut them short: put the trigger words first and keep them brief.
 - Rules for one skill or diagram type: edit that skill's `references/`.
-- Adding a diagram type or group: edit the registry in `scripts/build_commands.py`, add its reference, then run `--sync`. This regenerates `commands/`, `COMMANDS.md` and `references/catalog.md`.
-- Before a release: update the version in all three manifests, then run `python scripts/check_package.py`.
+- Adding a diagram type or group: edit the registry in `scripts/build_commands.py`, add its reference, then run `--sync`. This regenerates `commands/`, `COMMANDS.md`, `references/catalog.md` and the Codex plugin.
+- Never edit `../codex/system-analysis-design/` by hand. After any change to a skill or manifest, run `--sync` to update it.
+- Before a release: update the version in all three manifests, then run `python scripts/check_package.py --sync`.

@@ -13,7 +13,7 @@ Bạn có thể dùng skill mà không cần đọc bài học, và ngược l�
 
 ## Cài đặt skill
 
-Mới chỉ kiểm thử trên Claude Code. Các bước cho công cụ khác được viết theo tài liệu của công cụ đó.
+Đã kiểm thử trên Claude Code. Với Codex, đã kiểm thử việc cài và liệt kê skill (CLI 0.180.0). Các bước cho công cụ khác được viết theo tài liệu của công cụ đó.
 
 Trước hết tải repo về, rồi chạy lệnh của công cụ bạn dùng từ thư mục gốc của repo:
 
@@ -39,9 +39,12 @@ gemini extensions install ./plugins/system-analysis-design
 
 ```
 codex plugin marketplace add ./
+codex plugin add system-analysis-design@sad-skills
 ```
 
-Sau đó cài plugin từ marketplace này trong ứng dụng.
+Lệnh này cài 46 skill: sáu skill bên dưới, cộng một skill cho mỗi lệnh trong 40 lệnh, ví dụ `$system-analysis-design:dfd`. Mở phiên Codex mới rồi gõ `$` để chọn.
+
+Từ bản 0.176, Codex CLI chỉ cho mô hình thấy tên skill, không kèm mô tả. Nếu Codex không tự chọn đúng skill, hãy gọi tên skill, hoặc đặt `omit_skill_descriptions = false` trong mục `[features]` của `~/.codex/config.toml`.
 
 ### Antigravity
 
@@ -139,6 +142,7 @@ plugins/system-analysis-design/
   commands/                    40 lệnh
   shared/                      các rule được copy vào skill
   scripts/                     script kiểm tra và sinh file
+plugins/codex/                 bản plugin cho Codex, được sinh tự động
 .claude-plugin/, .agents/, .cursor-plugin/   file marketplace
 ```
 

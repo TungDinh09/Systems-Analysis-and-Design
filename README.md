@@ -13,7 +13,7 @@ You can use the skills without reading the lessons, and the other way round.
 
 ## Install the skills
 
-Only Claude Code has been tested. The steps for the other tools follow their documentation.
+Claude Code has been tested. For Codex, installing and listing the skills has been tested (CLI 0.180.0). The steps for the other tools follow their documentation.
 
 First get the repository, then run the commands for your tool from its root:
 
@@ -39,9 +39,12 @@ gemini extensions install ./plugins/system-analysis-design
 
 ```
 codex plugin marketplace add ./
+codex plugin add system-analysis-design@sad-skills
 ```
 
-Then install the plugin from that marketplace in the app.
+This installs 46 skills: the six below, plus one for each of the 40 commands, such as `$system-analysis-design:dfd`. Start a new Codex session, then type `$` to choose one.
+
+Codex CLI 0.176 and later show the model only skill names, not descriptions. If Codex does not pick a skill by itself, name it, or set `omit_skill_descriptions = false` under `[features]` in `~/.codex/config.toml`.
 
 ### Antigravity
 
@@ -139,6 +142,7 @@ plugins/system-analysis-design/
   commands/                    the 40 commands
   shared/                      rules copied into the skills
   scripts/                     package checks and generators
+plugins/codex/                 generated Codex version of the plugin
 .claude-plugin/, .agents/, .cursor-plugin/   marketplace files
 ```
 

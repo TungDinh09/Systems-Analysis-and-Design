@@ -173,7 +173,7 @@ def build():
         "|---|---|---|",
         "| Claude Code | `/system-analysis-design:<command>` | `/system-analysis-design:dfd docs/requirements.md` |",
         "| Gemini CLI | `/<command>` | `/dfd docs/requirements.md` |",
-        f"| Codex | `${DRAW} <command> <input>` | `${DRAW} dfd docs/requirements.md` |",
+        "| Codex | `$system-analysis-design:<command> <input>` | `$system-analysis-design:dfd docs/requirements.md` |",
         f"| Cursor | `/{DRAW} <command> <input>` | `/{DRAW} dfd docs/requirements.md` |",
         "",
         "The skills (" + ", ".join(f"`{p.parent.name}`" for p in sorted((ROOT / "skills").glob("*/SKILL.md")))

@@ -8,7 +8,7 @@
       "name": "system-analysis-design",
       "source": {
         "source": "local",
-        "path": "./plugins/system-analysis-design"
+        "path": "./plugins/codex/system-analysis-design"
       },
       "policy": {
         "installation": "AVAILABLE",

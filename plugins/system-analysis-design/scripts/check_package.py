@@ -1,4 +1,4 @@
-"""Check the package. With --sync, first copy the shared files into the skills and regenerate the commands.
+"""Check the package. With --sync, first copy the shared files into the skills and regenerate the commands and the Codex plugin.
 
 Uses only the Python standard library.
 """
@@ -9,6 +9,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
+import build_codex  # noqa: E402
 import build_commands  # noqa: E402
 
 MANIFESTS = ["plugin.json", ".claude-plugin/plugin.json", "gemini-extension.json"]
@@ -67,6 +68,10 @@ def main() -> int:
             errors.append(f"{skill.name}: missing {path}")
         for path in sorted(present - linked):
             errors.append(f"{skill.name}: {path} is never linked")
+
+    if sync:
+        build_codex.main()
+    errors += build_codex.problems()
 
     refs = {p.name for p in (ROOT / "skills" / "draw-system-diagram" / "references").glob("*.md")}
     commands = {t[0] for t in build_commands.TYPES}
